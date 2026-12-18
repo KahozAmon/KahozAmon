@@ -1,6 +1,6 @@
 # José Rodrigues dos Santos Neto
 
-### Telecomunicações · FTTH · Segurança da Informação · SOC
+### Técnico em Telecomunicações · Tecnólogo em Gestão da Tecnologia da Informação · Especialista em Segurança da Informação · Especialista em Engenharia de Redes e Telecomunicações
 
 📍 Natal/RN, Brasil
 
