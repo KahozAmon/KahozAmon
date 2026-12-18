@@ -4,7 +4,7 @@
 
 📍 Natal/RN, Brasil
 
-Técnico em Telecomunicações com registro ativo no **CRT-RN**, graduado em **Gestão da Tecnologia da Informação** (FASUL), especialista em **Segurança da Informação** e especialista/MBA em **Engenharia de Redes e Telecomunicações**.
+Técnico em Telecomunicações com registro ativo no **CRT-RN**, graduado em **Gestão da Tecnologia da Informação** (FASUL), com duas especializações: **Segurança da Informação** e **Engenharia de Redes e Telecomunicações**.
 
 Criador do **[Safe Core SOC Lab](https://safecoresec.com.br)** e candidato ao **Mestrado Acadêmico em Telecomunicações no PPgEEC/UFRN** (seleção 2027.1), com projeto sobre detecção e mitigação inteligente de anomalias e ataques DDoS em redes FTTH de provedores regionais utilizando machine learning na borda.
 
@@ -44,8 +44,8 @@ Projeto público e documentado de estudo Wi-Fi com ESP32.
 ## Formação
 
 - **Gestão da Tecnologia da Informação** — FASUL Educacional
-- **Especialização em Segurança da Informação**
-- **MBA em Engenharia de Redes e Telecomunicações**
+- **Especialização em Segurança da Informação** — FASUL Educacional
+- **Especialização em Engenharia de Redes e Telecomunicações** — Faculdade Batista de Minas Gerais (em andamento)
 - **Técnico em Telecomunicações** — registro CRT-RN ativo
 - **Candidato ao Mestrado Acadêmico em Telecomunicações** — PPgEEC/UFRN, seleção 2027.1
 
