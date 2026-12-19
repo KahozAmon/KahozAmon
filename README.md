@@ -35,9 +35,14 @@ Documentação pública, firmware privado.
 → [Documentação](https://github.com/KahozAmon/Potiguar-Apex-V1-docs)
 
 ### 🌵 C4ng4S3c v1.0
-Projeto público e documentado de estudo Wi-Fi com ESP32.
+Projeto de estudo Wi-Fi com ESP32. Documentação pública, código privado.
 ⚠️ **Uso apenas em laboratório, rede própria ou com autorização escrita.**
 → [Repositório](https://github.com/KahozAmon/C4ng4-S3c-docs)
+
+### הַשּׁוֹמֵר Hashomer — Guardião Wi-Fi Defensivo
+Ferramenta defensiva para ESP32 que detecta flood de deautenticação, evil twin e anomalias de AP. Somente leitura: observa e alerta, nunca ataca. Código aberto (MIT).
+*Ha'ayin hashomeret magen — o olho que guarda é um escudo.*
+→ [Repositório](https://github.com/KahozAmon/Hashomer-Guardiao-WiFi)
 
 ---
 
