@@ -37,7 +37,7 @@ Documentação pública, firmware privado.
 ### 🌵 C4ng4S3c v1.0
 Projeto público e documentado de estudo Wi-Fi com ESP32.
 ⚠️ **Uso apenas em laboratório, rede própria ou com autorização escrita.**
-→ [Repositório](https://github.com/KahozAmon/C4ng4-S3c-v1.0)
+→ [Repositório](https://github.com/KahozAmon/C4ng4-S3c-docs)
 
 ---
 
