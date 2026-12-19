@@ -1,4 +1,4 @@
-# José Rodrigues dos Santos Neto
+# José Rodrigues
 
 ### Técnico em Telecomunicações · Tecnólogo em Gestão da Tecnologia da Informação · Especialista em Segurança da Informação · Especialista em Engenharia de Redes e Telecomunicações
 
