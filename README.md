@@ -6,7 +6,7 @@
 
 Técnico em Telecomunicações com registro ativo no **CRT-RN**, **Tecnólogo em Gestão da Tecnologia da Informação — FASUL Educacional**, com duas especializações: **Segurança da Informação** e **Engenharia de Redes e Telecomunicações**.
 
-Criador do **[Safe Core SOC Lab](https://safecoresec.com.br)** e candidato ao **Mestrado Acadêmico em Telecomunicações no PPgEEC/UFRN** (seleção 2027.1), com projeto sobre detecção e mitigação inteligente de anomalias e ataques DDoS em redes FTTH de provedores regionais utilizando machine learning na borda.
+Criador do **[Safe Core SOC Lab](https://safecoresec.com.br)** e candidato ao **Mestrado Acadêmico em Telecomunicações no PPgEEC/UFRN** (seleção 2027.1).
 
 Minha linha de trabalho é uma só: **transformar experiência de campo em engenharia defensável** — rede que não cai, borda que enxerga o ataque e operação que documenta o que faz.
 
